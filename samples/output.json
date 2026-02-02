@@ -1,0 +1,37 @@
+{
+  "email": [
+    "u***@example.com"
+  ],
+  "url": [
+    "https://www.example.com"
+  ],
+  "phone": [
+    "(123) 456-7890",
+    "123-456-7890"
+  ],
+  "creditCard": [
+    "****-****-****-3456"
+  ],
+  "time": [
+    "14:30",
+    "2:30 PM"
+  ],
+  "htmlTag": [
+    "<div class=\"box\">",
+    "</div>",
+    "<script>",
+    "</script>"
+  ],
+  "hashtag": [
+    "#hashtag"
+  ],
+  "currency": [
+    "$19.99"
+  ],
+  "unsafe": [
+    "script",
+    "script",
+    "script",
+    "DROP TABLE"
+  ]
+}

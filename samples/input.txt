@@ -1,0 +1,9 @@
+Hello user@example.com, visit https://www.example.com now!
+Call me at (123) 456-7890 or 123-456-7890.
+My card is 1234-5678-9012-3456 but only last digits should show.
+Meeting time: 14:30 and also 2:30 PM.
+Here is some HTML: <div class="box">content</div>
+Bad script: <script>alert('hack')</script>
+SQL injection: DROP TABLE users;
+#hashtag is here and price is $19.99
+
